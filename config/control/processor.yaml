@@ -1,0 +1,13 @@
+# 决策与控制处理器参数
+enable_collision_avoidance: true # 是否启用避碰安全控制，取值: true/false
+parallel_error_threshold_deg: 12.0 # 平行误差阈值(°)，取值范围: [0,180]，建议: 5~30
+center_offset_threshold: 0.12 # 视野中心偏差阈值(归一化)，取值范围: [0,1.5]，建议: 0.05~0.3
+min_fusion_quality: 0.12 # 判定检测有效的最小融合质量，取值范围: [0,1]
+min_near_quality: 0.2 # 进入 near 阶段所需最小融合质量，取值范围: [0,1]
+min_prediction_confidence: 0.35 # 预测置信度下限，取值范围: [0,1]
+sonar_stable_hold_sec: 1.0 # 声呐稳定保持时间(s)，取值范围: >=0，建议: 0.2~5.0
+camera_stable_hold_sec: 1.5 # 相机稳定保持时间(s)，取值范围: >=0，建议: 0.2~5.0
+camera_alignment_hold_sec: 2.0 # 相机平行+居中保持时间(s)，取值范围: >=0，建议: 0.2~8.0
+all_lost_hold_sec: 2.0 # 全丢失切回 target_lost 保持时间(s)，取值范围: >=0
+sonar_unstable_hold_sec: 1.0 # 声呐不稳定回退保持时间(s)，取值范围: >=0
+camera_unstable_hold_sec: 1.5 # 相机不稳定回退保持时间(s)，取值范围: >=0

@@ -1,0 +1,22 @@
+# 感知处理器参数（主配置）
+sonar_backend: both # 声呐后端模式，取值: opencv/yolo/both
+camera_backend: both # 相机后端模式，取值: opencv/yolo/both
+
+sonar_opencv:
+  gaussian_kernel_size: 5 # 高斯核大小，取值范围: 正奇数，建议: 3~11
+  canny_threshold1: 60 # Canny 低阈值，取值范围: >=0，建议: 10~150
+  canny_threshold2: 180 # Canny 高阈值，取值范围: >=0 且>=threshold1，建议: 50~300
+  hough_threshold: 40 # 霍夫直线票数阈值，取值范围: >0，建议: 10~200
+  hough_min_line_length: 40 # 最短线段像素长度，取值范围: >0，建议: 10~500
+  hough_max_line_gap: 20 # 允许最大断裂像素，取值范围: >=0，建议: 0~100
+
+camera_opencv:
+  gaussian_kernel_size: 3 # 高斯核大小，取值范围: 正奇数，建议: 3~11
+  canny_threshold1: 40 # Canny 低阈值，取值范围: >=0，建议: 10~150
+  canny_threshold2: 120 # Canny 高阈值，取值范围: >=0 且>=threshold1，建议: 50~300
+  min_area_ratio: 0.002 # 最小面积占比，取值范围: (0,1)，建议: 0.0005~0.05
+  min_aspect_ratio: 2.2 # 最小长宽比，取值范围: >1，建议: 1.2~10
+
+yolo:
+  sonar_model_path: # 声呐模型路径，取值: 文件路径或留空
+  camera_model_path: # 相机模型路径，取值: 文件路径或留空

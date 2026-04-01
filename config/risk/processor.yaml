@@ -1,0 +1,11 @@
+# 风险评估处理器参数
+enabled: true # 是否启用风险评估与预警，取值: true/false
+critical_distance_m: 1.5 # critical 距离阈值(m)，取值范围: >0，建议: 0.5~5.0
+high_distance_m: 3.0 # high 距离阈值(m)，取值范围: >critical_distance_m
+medium_distance_m: 5.0 # medium 距离阈值(m)，取值范围: >high_distance_m
+critical_ttc_sec: 2.5 # critical TTC 阈值(s)，取值范围: >0，建议: 0.5~5.0
+high_ttc_sec: 5.0 # high TTC 阈值(s)，取值范围: >critical_ttc_sec
+medium_ttc_sec: 8.0 # medium TTC 阈值(s)，取值范围: >high_ttc_sec
+yaw_raise_threshold_deg: 25.0 # 航向增级角阈值(°)，取值范围: [0,180]
+yaw_raise_distance_m: 5.0 # 航向增级生效距离(m)，取值范围: >0
+posture_raise_threshold_deg: 45.0 # 姿态偏差增级阈值(°)，取值范围: [0,180]

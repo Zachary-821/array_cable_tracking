@@ -1,0 +1,12 @@
+# 融合与预测处理器参数
+enable_prediction_fusion: true # 是否启用预测融合/外推，取值: true/false
+alignment_window_sec: 1.5 # 多源对齐窗口秒数，取值范围: >0，建议: 0.2~5.0
+clock_future_tolerance_sec: 0.8 # 允许“未来时间戳”容忍秒数，取值范围: >=0，建议: 0~2.0
+clock_stale_tolerance_sec: 4.0 # 过期数据阈值秒数，取值范围: >0，建议: 0.5~30
+prediction_tracking_dt_cap_sec: 1.8 # 跟踪态预测最大 dt，取值范围: >0，建议: 0.2~5.0
+prediction_search_dt_cap_sec: 0.9 # 搜索态预测最大 dt，取值范围: >0，建议: 0.1~3.0
+prediction_tracking_scale: 0.82 # 跟踪态速度缩放，取值范围: [0,2]，建议: 0.3~1.2
+prediction_search_scale: 0.28 # 搜索态速度缩放，取值范围: [0,2]，建议: 0.05~0.8
+prediction_decay_after_steps: 3 # 连续纯预测后开始衰减的步数，取值范围: >=0，建议: 1~10
+prediction_decay_factor: 0.45 # 预测衰减倍率，取值范围: (0,1]，建议: 0.2~0.8
+feedback_search_linear_scale: 0.4 # 搜索反馈线性缩放，取值范围: [0,1]，建议: 0.1~0.7

@@ -1,0 +1,23 @@
+{
+  "_comment": "MQTT 话题映射配置：subscribe 为输入话题，publish 为输出话题",
+  "_range": "所有话题值必须是非空字符串，建议保持模块前缀一致且全局唯一",
+  "_subscribe_comment": "订阅输入话题映射，键为内部语义名，值为真实 MQTT Topic",
+  "_publish_comment": "发布输出话题映射，键为内部语义名，值为真实 MQTT Topic",
+  "subscribe": {
+    "sonar_raw_image": "rovBus/SGLGZ/sonar/sonar_raw_image",
+    "camera_raw_image": "rovBus/SGLGZ/camera/camera_raw_image",
+    "usbl_position": "rovBus/SGLGZ/usbl/usbl_position"
+  },
+  "publish": {
+    "sonar_progress_image": "rovBus/SGLGZ/sonar/sonar_progress_image",
+    "sonar_detect": "rovBus/SGLGZ/sonar/sonar_detect",
+    "camera_progress_image": "rovBus/SGLGZ/camera/camera_progress_image",
+    "camera_detect": "rovBus/SGLGZ/camera/camera_detect",
+    "target_tracking_state": "rovBus/SGLGZ/fusion/target_tracking_state",
+    "rov_motion_command": "rovBus/SGLGZ/control/rov_motion_command",
+    "collision_avoidance_command": "rovBus/SGLGZ/control/collision_avoidance_command",
+    "collision_warning": "rovBus/SGLGZ/risk/collision_warning",
+    "collision_warning_detect": "rovBus/SGLGZ/risk/collision_warning_detect",
+    "collision_warning_image": "rovBus/SGLGZ/camera/collision_warning_image"
+  }
+}

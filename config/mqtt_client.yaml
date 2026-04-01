@@ -1,0 +1,9 @@
+# MQTT 客户端连接参数
+host: "127.0.0.1" # Broker 地址，取值: IPv4/域名
+port: 1883 # Broker 端口，取值范围: 1~65535，常用: 1883/8883
+keepalive: 60 # MQTT 保活秒数，取值范围: >0，建议: 15~300
+client_id: "sglgz-tracking" # 客户端 ID，取值: 非空字符串，建议全局唯一
+qos: 1 # 服务质量等级，取值范围: 0/1/2
+username: "rov702" # 登录用户名，未鉴权可置空
+password: "123456" # 登录密码，未鉴权可置空
+clean_session: true # 会话清理模式，取值: true/false

@@ -1,0 +1,7 @@
+# 运行时基础参数配置
+runtime:
+  module_name: "array-cable-tracking" # 模块标识名，建议: 非空字符串
+  queue_maxsize: 200 # 异步队列容量，取值范围: >0，建议: 50~5000
+  worker_count: 4 # 并行处理协程数，取值范围: >0，建议: 1~32
+  enable_backpressure_drop_oldest: true # 队列满时是否丢弃最旧消息，取值: true/false
+  poll_timeout_sec: 0.2 # 队列轮询超时秒数，取值范围: >0，建议: 0.05~2.0
